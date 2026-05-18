@@ -1,0 +1,7 @@
+Verifique as pastas: Você deve ter tcc/assets/, tcc/js/ e tcc/php/.
+
+Abra o XAMPP: Dê Start no Apache.
+
+Acesse: http://localhost/tcc/index.html.
+
+Teste o Relatório: Clique em "Gerar Relatório". Ele vai abrir a janela de impressão do Windows. Se você escolher "Salvar como PDF", terá o seu relatório pronto!
